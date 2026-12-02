@@ -163,7 +163,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[lora.pro](https://t.me/mono_me_bot)__ : _AI photo studio: send a photo, pick a ready style preset, get a portrait back that keeps your face. Also photo-to-video, sticker packs and photo restoration. [Website](https://lora.pro)._
 - __[Murka Dream Bot](https://t.me/MurkaDreamBot)__ : _AI-powered dream interpretation bot. Send a dream and get a personalized analysis. Works in DMs and groups. [Website](https://www.murkaverse.com)._
 - __[ozvuchka_free_bot](https://t.me/ozvuchka_free_bot)__ : _Free Russian TTS bot — text to voice message, lifelike AI voices, no limits._
-- __[Starwig](https://t.me/linwan_velvet_bot)__ : _Bilingual AI companion bot with ten characters, persistent memory, voice replies, on-demand photos and short videos; wholesome conversations, paid with Telegram Stars. [Website](https://starwig.online)._
+- __[Starwig](https://t.me/linwan_velvet_bot)__ : _Bilingual AI companion bot with ten characters, persistent memory, voice replies, on-demand photos and short videos; playful companion chat, no explicit content; paid with Telegram Stars. [Website](https://starwig.online)._
 - __[Tarot Astral](https://t.me/Tar0_Astral_bot?start=gh_awesome)__ : _AI tarot, astrology and manifestation readings from three reader personas in English and Russian, first reading free._
 - __[Videos Craft Bot](https://t.me/VideosCraftBot)__ : _Turns a text prompt into a YouTube video._
 
