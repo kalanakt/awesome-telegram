@@ -30,6 +30,7 @@ Pull requests are welcome: add your bot, tool or library, or remove something th
   - [Productivity](#productivity)
   - [Social](#social)
   - [Learning and Reference](#learning-and-reference)
+  - [News](#news)
   - [Utilities](#utilities)
 - [Web Tools](#web-tools)
 - [Channels](#channels)
@@ -138,6 +139,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 ### Downloaders
 
 - __[Cyber Collector](https://t.me/cybercollectorbot)__ : _Download videos from TikTok (no watermark), Instagram Reels/Stories, YouTube Shorts, X/Twitter and Facebook. No signup required._
+- __[GetVideo](https://t.me/vidhubx_bot?start=src_gh_kalanakt)__ : _Send a link from YouTube, TikTok, Instagram, X or 1000+ other sites and get the video or audio back. Free, 12 languages, works in group chats too._
 - __[ReelScraper](https://t.me/reel_scraper_bot)__ : _Send an Instagram or Facebook reel link and get the video back in the chat. Works in group chats too: add it to a group and it replies to every reel link with the video. Free, with optional paid plans. [Website](https://reelscraper.net/telegram-bot)._
 - __[TikTapSaveBot](https://t.me/TikTapSaveBot)__ : _Downloads TikTok, Instagram and X/Twitter videos without the watermark in HD, right inside Telegram. 3 free downloads, then unlock via Telegram Stars. Works inline._
 - __[URL Uploader X](https://t.me/urluploadxbot)__ : _Uploads files to Telegram from a direct link._
@@ -227,10 +229,15 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[LokaSay](https://t.me/LokaSayLanguage_bot?startapp=cp_9d908ebb0f75935c)__ : _English, Thai and Bahasa Indonesia practice in Telegram with Roger the sphynx cat. Russian interface._
 - __[Wikipedia Search](https://t.me/wiki)__ : _Search Wikipedia from any chat by typing @wiki and your query._
 
+### News
+
+- __[Pidpysnyk](https://t.me/PidpysnykBot?start=dir_kalanakt)__ : _Ukrainian news that matters to you: pick topics and how many posts a day, and the bot sends the most important ones. Posts are in Ukrainian. [Website](https://pidpysnyk.ai)._
+
 ### Utilities
 
 - __[Account Created Date](https://t.me/AccountCreatedBot)__ : _Estimate Telegram account creation dates via forwarded messages, usernames, or contacts. Supports multiple languages._
 - __[Lunka VPN](https://t.me/lunka_vpn_bot?start=src-cat-gh-kalanakt)__ : _Subscription VPN bot in Russian: one subscription link for up to 5 devices, VLESS with REALITY, servers in 8 countries. 3-day trial, no auto-renewal; pay via SBP or Telegram Stars. [Website](https://lunka.co)._
+- __[Media Clean](https://t.me/AIMediaclean_bot?start=awesome_kalanakt)__ : _Removes hidden AI and editing metadata (C2PA, XMP, IPTC, software tags) from photos and videos before you post them to Instagram or TikTok. Also downloads TikTok and Instagram videos by link. Free, files up to 50 MB, 13 interface languages. [Website](https://landing-production-21d4.up.railway.app)._
 - __[Metadata searcher](https://t.me/Metadatarobot)__ : _Inspect and remove supported file metadata in Telegram; images, audio and documents up to 20 MB (Russian interface)._
 - __[One Buck VPN](https://t.me/onebuck_vpn_bot?start=cat_gh_kalanakt)__ : _VPN right inside Telegram from $2/month: Swedish server on VLESS/Reality, works on mobile internet too. Connect in a minute with Happ or our Android and Windows apps; 1-day free trial; pay by card, crypto or Telegram Stars. [Website](https://1buckvpn.com)._
 - __[RealAddrBot](https://t.me/RealAddrBot)__ : _Free identity & address generator. 21 countries, 3 depth levels (basic/extended/full), built-in temp email inbox on private domain, 12 languages. Generates names, addresses, SSN, credit cards (Luhn-valid). Privacy-first, no logging. [Website](https://realaddrbot.com)._
@@ -245,6 +252,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[OpenSparta](https://opensparta.com/en)__ : _SaaS workspace for managing connected Telegram accounts and proxies, with relevant conversation discovery._
 - __[TeleBotBuilder](https://telebotbuilder.com)__ : _No-code visual builder for Telegram bots on web and Android, with an AI builder, templates, broadcasts, live chat and Telegram Stars payments._
 - __[Telemoon](https://telemoon.app/)__ : _Free Telegram channel statistics without login: subscriber history, views per post, mentions between channels, ad analytics, full-text search across posts and a bot catalog with monthly users and ads. A remote MCP server for AI assistants is available with a free account._
+- __[Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap)__ : _Paid Apify actor that exports posts, views, reactions and media of public channels to JSON via the t.me/s/ web preview, without a Telegram account._
 - __[TeleTraff](https://teletraff.com/en)__ : _Browser panel for running several Telegram accounts: session and tdata import, proxies, account warm-up, AI comments under channel posts and audience parsing._
 - __[TG Gifts](https://tggifts.com/)__ : _Estimates the value of Telegram collectible gifts and usernames from public Fragment listings and sales, with a range and a confidence level. Free to use; the alerts bot @w3radar_bot has a free trial and optional paid plans._
 - __[TG Market](https://tgmarket.io/)__ : _Web catalog of public Telegram channels with search by topic, language and country, subscriber and reach history, ER, ad history, exports, REST API and a remote MCP server._
@@ -378,6 +386,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Claude Telegram Supercharged](https://github.com/k1p1l0/claude-telegram-supercharged)__ : _Drop-in upgrade for the official Claude Code Telegram plugin with voice transcription and replies, message history and memory, live tool progress, and a self-restarting daemon._
 - __[English Wikipedia Link Converter](https://github.com/jnton/english-wikipedia-link-converter-telegram-bot)__ : _Telegram bot that converts any non-English Wikipedia link into its English equivalent._
 - __[freqtrade](https://github.com/freqtrade/freqtrade)__ : _Free, open source crypto trading bot._
+- __[Manolo Bot](https://github.com/cccaballero/manolo_bot)__ : _Self-hosted Telegram AI chat bot and Python library with an LLM agent loop, MCP tools, RAG and support for OpenAI, Gemini or local models._
 - __[Receipt Splitter CLI (@Drat7robot)](https://github.com/LUX1984/receipt-splitter-cli)__ : _Open-source Gemini Vision receipt parser & interactive group bill splitter bot inside Telegram._
 - __[rss bot](https://github.com/iovxw/rssbot)__ : _Lightweight Telegram RSS notification bot._
 - __[TediCross](https://github.com/TediCross/TediCross)__ : _Bridges chats between Telegram and Discord._
