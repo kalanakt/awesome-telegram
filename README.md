@@ -168,6 +168,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Starwig](https://t.me/linwan_velvet_bot)__ : _Bilingual AI companion bot with ten characters, persistent memory, voice replies, on-demand photos and short videos; playful companion chat, no explicit content; paid with Telegram Stars. [Website](https://starwig.online)._
 - __[Tarot Astral](https://t.me/Tar0_Astral_bot?start=gh_awesome)__ : _AI tarot, astrology and manifestation readings from three reader personas in English and Russian, first reading free._
 - __[Videos Craft Bot](https://t.me/VideosCraftBot)__ : _Turns a text prompt into a YouTube video._
+- __[zosee AI Image Generator](https://t.me/zosee_image_bot?start=uawesome)__ : _Create pictures from a text prompt or edit your own photo with Nano Banana, GPT Image and Seedream. [Website](https://telegramgenerator.com)._
 
 ### Crypto and Finance
 
