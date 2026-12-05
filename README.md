@@ -30,6 +30,7 @@ Pull requests are welcome: add your bot, tool or library, or remove something th
   - [Productivity](#productivity)
   - [Social](#social)
   - [Learning and Reference](#learning-and-reference)
+  - [News](#news)
   - [Utilities](#utilities)
 - [Web Tools](#web-tools)
 - [Channels](#channels)
@@ -226,6 +227,10 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Code Stars](https://t.me/code_stars)__ : _Code Stars highlights the most popular GitHub repos from the last hour, helping you discover innovative projects early._
 - __[LokaSay](https://t.me/LokaSayLanguage_bot?startapp=cp_9d908ebb0f75935c)__ : _English, Thai and Bahasa Indonesia practice in Telegram with Roger the sphynx cat. Russian interface._
 - __[Wikipedia Search](https://t.me/wiki)__ : _Search Wikipedia from any chat by typing @wiki and your query._
+
+### News
+
+- __[Pidpysnyk](https://t.me/PidpysnykBot?start=dir_kalanakt)__ : _Ukrainian news that matters to you: pick topics and how many posts a day, and the bot sends the most important ones. Posts are in Ukrainian. [Website](https://pidpysnyk.ai)._
 
 ### Utilities
 
