@@ -301,6 +301,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[FinchGram](https://github.com/FinchGram/FinchGram)__ : _Unofficial open-source Telegram client for macOS 12+ on Apple silicon, written in Rust with a Slint UI. [Website](https://www.finchgram.com)._
 - __[Forkgram Android](https://github.com/forkgram/TelegramAndroid)__ : _Fork client of Telegram app for Android._
 - __[Forkgram Desktop](https://github.com/forkgram/tdesktop)__ : _Fork of Telegram Desktop messaging app._
+- __[FullGram](https://github.com/shermanko/FullGram)__ : _An unofficial Telegram client for iOS with Ghost Mode and Python, Lua and Rust plugin support._
 - __[Guidegram](https://github.com/guidegram/guidegram)__ : _High-capacity multi-account Telegram desktop client (100+ isolated profiles with automated anti-censorship proxy routing), featuring Ghost Mode, audit preservation, user presence & profile tracking, group analytics, and a built-in MCP server for AI agents._
 - __[Kotatogram Desktop](https://github.com/kotatogram/kotatogram-desktop)__ : _Experimental Telegram Desktop fork._
 - __[Nekogram](https://github.com/Nekogram/Nekogram)__ : _Open-source third-party Telegram client with few but useful mods._
