@@ -409,6 +409,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[node-telegram-bot-api examples](https://github.com/yagop/node-telegram-bot-api/tree/master/examples)__ : _Node.js: official node-telegram-bot-api examples._
 - __[php-telegram-bot example-bot](https://github.com/php-telegram-bot/example-bot)__ : _PHP: A-Z example bot built with php-telegram-bot._
 - __[TeleDart example](https://github.com/DinoLeung/TeleDart/tree/master/example)__ : _Dart: TeleDart example bot._
+- __[Telegram AI Bot Lite](https://github.com/nimaai1528/telegram-ai-bot-lite)__ : _JavaScript: zero-dependency Netlify Functions template for a Gemini AI chat bot with Groq fallback._
 - __[telegram-bot-monetization](https://github.com/mgram-web/telegram-bot-monetization)__ : _Python: aiogram 3 template that monetizes a bot with sponsor force-subscribe tasks and Reply Ads._
 - __[telegram-bot-ruby examples](https://github.com/atipugin/telegram-bot-ruby/tree/master/examples)__ : _Ruby: telegram-bot-ruby examples._
 - __[telegram-bot-swift examples](https://github.com/rapierorg/telegram-bot-swift/tree/master/Examples)__ : _Swift: telegram-bot-swift examples._
