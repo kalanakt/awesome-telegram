@@ -273,6 +273,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 ## Channels
 
 - __[Arbitrage Inception](https://t.me/ArbitrageInception)__ : _Official community channel for Arb-Inc All-in-Dex, an open-source BNB Smart Chain DEX aggregator, bridge and limit-order interface. [Website](https://arbitrage-inc.exchange)._
+- __[AviSniper Live](https://t.me/avisniper_live)__ : _Live Russian feed of filtered below-market electronics listings (iPhone, MacBook, RTX, PS5) with calculated margin after marketplace fees. [Website](https://avisniper.ru/)._
 - __[Crawlbench](https://t.me/crawlbench)__ : _Channel for Facebook Marketplace buyers and resellers with listing price checks and flipping tips. [Website](https://crawlbench.com)._
 - __[Dissonance.fi](https://t.me/dissonance_fi)__ : _Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth. [Website](https://dissonance.fi)._
 - __[白嫖线报局](https://t.me/FreeLootDailyHub)__ : _Daily Chinese-language alerts for free games on Epic, Steam and GOG, paid apps gone free and software giveaways, with official claim links only._
