@@ -203,6 +203,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 ### Productivity
 
+- __[AviSniper](https://t.me/AviSniperRuBot?start=awesome)__ : _Secondary-market electronics deal-monitoring bot with pawnbroker filtering, net margin after 7% marketplace fees, and 1-to-1 delivery queuing (RU). [Website](https://avisniper.ru/)._
 - __[Book March Bot](https://t.me/bookmarchbot)__ : _Saves your favorite links so you can find and send them later._
 - __[Broodli](https://t.me/broodli_bot?start=src_awesome)__ : _Family planner for households: a daily plan with real time blocks, shared shopping and task lists, and reminders. Free tier plus a 7-day Pro trial. [Website](https://broodli.com)._
 - __[CountdownDaysBot](https://t.me/CountdownDaysBot)__ : _Countdown to a date in a group or private chat, shown as one card that is edited each day. Free for 2 countdowns per chat, Pro optional._
