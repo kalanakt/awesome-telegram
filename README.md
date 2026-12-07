@@ -174,6 +174,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 ### Crypto and Finance
 
+- __[Charts GG](https://t.me/chartsgg_bot)__ : _Sends a chart picture for 200 crypto assets inline (`@chartsgg_bot BTC 4h`) or in groups (`/chart BTC 4h`), plus `/liq` for 24-hour liquidations and `/funding BTC` for funding rates by exchange. Alerts set on the web chart arrive with a picture of the chart. Free; alerts are free up to 5 active. [Website](https://chartsgg.com/telegram-bot)._
 - __[CoinPing](https://t.me/CoinPingAlertBot)__ : _Multi-condition crypto price alerts via Telegram: price thresholds, 24h % change, and cross-exchange spreads. [Open Source](https://github.com/SeigeC/coinping-bot). Free tier: 3 alerts._
 - __[CopyHype](https://t.me/copyhypefamilybot)__ : _Copy active Hyperliquid traders in one tap or trade crypto, stocks, gold, indices and meme perps solo, from a non-custodial wallet, with a free 7-day practice mode. [Website](https://copyhype.family)._
 - __[CryptoAML](https://t.me/cryptoamlscan_bot)__ : _Checks a crypto wallet address for AML risk across 17 networks and reports direct OFAC matches separately, with one free check before paid ones._
