@@ -200,6 +200,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[TeleCrow](https://telecrow.com)__ : _No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery._
 - __[TOPTL](https://t.me/toptlbot)__ : _Discover Telegram channels, groups, and bots, and vote for your favorites. [Website](https://toptl.net)._
 - __[Your Ads Here](https://t.me/youradsherebot?start=src_github)__ : _Post a free daily ad for your channel, group, bot or business, translated into English and reviewed by a human before publication._
+- __[Zmistik](https://t.me/ZmistikBot)__ : _Monitors online sources, discovers relevant content, generates post drafts and schedules publications for Telegram channels._ [Website](https://www.zmistik.com/).
 
 ### Productivity
 
