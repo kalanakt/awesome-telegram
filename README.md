@@ -92,6 +92,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[A Cute Bot](https://t.me/acutebot)__ : _Information about your favorite anime, manga, movies and TV shows._
 - __[Bae Suzy](https://t.me/SpaciousUniversBot)__ : _Movie and TV series filter and store bot._
 - __[Shoof Aflam](https://t.me/shoof_aflam_bot)__ : _Search where to watch 14,000+ Arabic movies and series across 18 streaming platforms. Returns poster, rating, and direct links._
+- __[Plenka TV](https://t.me/plenkatvbot)__ : _Telegram Mini App and bot for browsing movies, series, free public-domain Open Movies, and live TV channels with EPG, plus episode release alerts and Smart TV pairing. [Website](https://plenka.tv/en/)._
 
 ### Subtitles
 
@@ -280,6 +281,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[币圈线报局](https://t.me/CryptoAlphaBrief)__ : _Daily Chinese-language crypto market brief with BTC, ETH and SOL prices, the Fear and Greed Index and top headlines. Data only, not financial advice._
 - __[Python + AI Channel](https://t.me/pythontrendingweekly)__ : _A Chinese-language channel sharing curated Python and AI articles, open-source projects, tools, podcasts and trending topics._
 - __[夸克网盘学习资源](https://t.me/kuake0007)__ : _Daily Chinese-language channel sharing curated learning resources, textbooks, exam prep, ebooks and AI tools via Quark Drive, with a companion web library. [Website](https://joken007.github.io/quark-resource-library/)._
+- __[Plenka TV Global](https://t.me/plenkatv_global)__ : _Official Plenka TV channel with product updates, Android TV and Smart TV (Media Station X) guides, free live TV and Open Movies highlights. [Website](https://plenka.tv/en/)._
 
 ## Open Source
 
