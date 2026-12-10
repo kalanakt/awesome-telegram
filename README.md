@@ -169,11 +169,13 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[ozvuchka_free_bot](https://t.me/ozvuchka_free_bot)__ : _Free Russian TTS bot — text to voice message, lifelike AI voices, no limits._
 - __[Starwig](https://t.me/linwan_velvet_bot)__ : _Bilingual AI companion bot with ten characters, persistent memory, voice replies, on-demand photos and short videos; playful companion chat, no explicit content; paid with Telegram Stars. [Website](https://starwig.online)._
 - __[Tarot Astral](https://t.me/Tar0_Astral_bot?start=gh_awesome)__ : _AI tarot, astrology and manifestation readings from three reader personas in English and Russian, first reading free._
+- __[TG AI Chat](https://t.me/tgai_chat_bot)__ : _AI assistant bot in Telegram for Q&A, writing, and everyday tasks, part of the TG AI messenger ecosystem. [Website](https://tgapp.ai)._
 - __[Videos Craft Bot](https://t.me/VideosCraftBot)__ : _Turns a text prompt into a YouTube video._
 - __[zosee AI Image Generator](https://t.me/zosee_image_bot?start=uawesome)__ : _Create pictures from a text prompt or edit your own photo with Nano Banana, GPT Image and Seedream. [Website](https://telegramgenerator.com)._
 
 ### Crypto and Finance
 
+- __[Charts GG](https://t.me/chartsgg_bot)__ : _Sends a chart picture for 200 crypto assets inline (`@chartsgg_bot BTC 4h`) or in groups (`/chart BTC 4h`), plus `/liq` for 24-hour liquidations and `/funding BTC` for funding rates by exchange. Alerts set on the web chart arrive with a picture of the chart. Free; alerts are free up to 5 active. [Website](https://chartsgg.com/telegram-bot)._
 - __[CoinPing](https://t.me/CoinPingAlertBot)__ : _Multi-condition crypto price alerts via Telegram: price thresholds, 24h % change, and cross-exchange spreads. [Open Source](https://github.com/SeigeC/coinping-bot). Free tier: 3 alerts._
 - __[CopyHype](https://t.me/copyhypefamilybot)__ : _Copy active Hyperliquid traders in one tap or trade crypto, stocks, gold, indices and meme perps solo, from a non-custodial wallet, with a free 7-day practice mode. [Website](https://copyhype.family)._
 - __[CryptoAML](https://t.me/cryptoamlscan_bot)__ : _Checks a crypto wallet address for AML risk across 17 networks and reports direct OFAC matches separately, with one free check before paid ones._
@@ -182,6 +184,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[HelmSwap Bot](https://t.me/HelmSwapBot)__ : _Free token scanner for groups: paste a Solana token address to get price, liquidity, mint/freeze checks and a buy button._
 - __[Invoice Bot](https://t.me/autoinvoicerobot?start=gh_kalanakt)__ : _Builds PDF invoices, acts of completed work, service agreements and USDT/USDC crypto invoices with a QR code through a short wizard, in English or Russian. 3 documents a month free, Pro via Telegram Stars. [Website](https://schetminuta.pages.dev)._
 - __[Nyria](https://t.me/NyriaAlertsBot)__ : _Reads the trade alerts people post in a Telegram group or channel you run and places them as orders in your own broker account. Messages from other bots aren't read. Free paper account to test first. [Website](https://nyria.io)._
+- __[PerpGuard](https://t.me/PerpGuard_Bot)__ : _Liquidation alerts for Binance futures. Free without an API key: send a contract and the liquidation price you read in the Binance app, and it messages you at 10%, 5% and 2% from it. With a read-only key it reads your positions itself. Optional automatic protection tops up a position from free margin and, if none is left, reduces the position step by step before liquidation, using a key that can never withdraw. [Website](https://perpguard.com)._
 - __[Polycool](https://t.me/PolycoolApp_bot)__ : _Copy top Polymarket traders automatically, follow smart money in real time and trade prediction markets in Telegram._
 - __[QuickRadar](https://t.me/QuickRadarBot)__ : _Modular crypto alerts & arbitrage monitoring — visual no-code rule builder for price, funding, open interest and executable spread across 14 exchanges (CEX + DEX), delivered in Telegram. [Website](https://quickradar.win)._
 - __[Rugsight](https://t.me/rugsight_bot)__ : _Free Solana token rug-risk check: send `/check` with a mint address for a 0-100 score, a grade and the flags behind it (mint and freeze authority, Token-2022 extensions, holder concentration, liquidity). Works in groups. [Open Source](https://github.com/rugsightapp/rugsight). [Website](https://rugsight.rugsight.workers.dev/telegram)._
@@ -190,6 +193,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[TV-Hub Bot](https://t.me/TvHub_Bot)__ : _Executes crypto trading signals that you forward from Telegram channels on Binance, Bybit, OKX, KuCoin, Coinbase, Bitget and Hyperliquid. Sends trade notifications and manages open positions with `/trade`. Demo accounts free. [Website](https://www.tv-hub.org/)._
 - __[Ygift](https://t.me/Ygift_bot)__ : _Telegram collectible gift valuation, rarity lookup, marketplace floor tracking, and public portfolio pricing. [Website](https://giftcheckertg.com)._
 - __[Zeus Tools](https://t.me/TheZeusBuybot)__ : _Crypto buy and sell alerts for token groups on Arc, Robinhood Chain and Solana that name each buyer (whale, smart trader, new holder or bot), with a live Top 10 trending channel. [Website](https://zeustools.app)._
+- __[IMBA Wallet](https://t.me/imbawallet_bot)__ : _Multi-chain crypto wallet (USDT, TON, BTC) in Telegram with instant virtual Visa & Mastercard cards (Apple Pay & Google Pay), global travel eSIMs, and digital gift cards._
 
 ### Channel and Community Tools
 
@@ -201,9 +205,11 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[TeleCrow](https://telecrow.com)__ : _No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery._
 - __[TOPTL](https://t.me/toptlbot)__ : _Discover Telegram channels, groups, and bots, and vote for your favorites. [Website](https://toptl.net)._
 - __[Your Ads Here](https://t.me/youradsherebot?start=src_github)__ : _Post a free daily ad for your channel, group, bot or business, translated into English and reviewed by a human before publication._
+- __[Zmistik](https://t.me/ZmistikBot)__ : _Monitors online sources, discovers relevant content, generates post drafts and schedules publications for Telegram channels._ [Website](https://www.zmistik.com/).
 
 ### Productivity
 
+- __[AviSniper](https://t.me/AviSniperRuBot?start=awesome)__ : _Secondary-market electronics deal-monitoring bot with pawnbroker filtering, net margin after 7% marketplace fees, and 1-to-1 delivery queuing (RU). [Website](https://avisniper.ru/)._
 - __[Book March Bot](https://t.me/bookmarchbot)__ : _Saves your favorite links so you can find and send them later._
 - __[Broodli](https://t.me/broodli_bot?start=src_awesome)__ : _Family planner for households: a daily plan with real time blocks, shared shopping and task lists, and reminders. Free tier plus a 7-day Pro trial. [Website](https://broodli.com)._
 - __[CountdownDaysBot](https://t.me/CountdownDaysBot)__ : _Countdown to a date in a group or private chat, shown as one card that is edited each day. Free for 2 countdowns per chat, Pro optional._
@@ -243,7 +249,8 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 - __[Account Created Date](https://t.me/AccountCreatedBot)__ : _Estimate Telegram account creation dates via forwarded messages, usernames, or contacts. Supports multiple languages._
 - __[Lunka VPN](https://t.me/lunka_vpn_bot?start=src-cat-gh-kalanakt)__ : _Subscription VPN bot in Russian: one subscription link for up to 5 devices, VLESS with REALITY, servers in 8 countries. 3-day trial, no auto-renewal; pay via SBP or Telegram Stars. [Website](https://lunka.co)._
-- __[Media Clean](https://t.me/AIMediaclean_bot?start=awesome_kalanakt)__ : _Removes hidden AI and editing metadata (C2PA, XMP, IPTC, software tags) from photos and videos before you post them to Instagram or TikTok. Also downloads TikTok and Instagram videos by link. Free, files up to 50 MB, 13 interface languages. [Website](https://landing-production-21d4.up.railway.app)._
+- __[Media Clean](https://t.me/AIMediaclean_bot?start=awesome_kalanakt)__ : _Removes hidden AI and editing metadata (C2PA, XMP, IPTC, software tags) from photos and videos before you post them to Instagram or TikTok. Free, files up to 50 MB, 33 interface languages. [Website](https://landing-production-21d4.up.railway.app)._
+- __[Media Clean Save](https://t.me/MediaCleanSave_bot?start=awesome_kalanakt)__ : _Downloads TikTok and Instagram videos by link and returns them with hidden metadata removed (app tags, platform comments), no re-encoding, plus a short report of what was removed. Free, files up to 50 MB._
 - __[Metadata searcher](https://t.me/Metadatarobot)__ : _Inspect and remove supported file metadata in Telegram; images, audio and documents up to 20 MB (Russian interface)._
 - __[One Buck VPN](https://t.me/onebuck_vpn_bot?start=cat_gh_kalanakt)__ : _VPN right inside Telegram from $1/month: Swedish server on VLESS/Reality, switches to a backup route by itself. Connect in a minute with Happ or our Android and Windows apps; 1-day free trial; can be bought as a gift; pay by card, crypto or Telegram Stars. [Website](https://1buckvpn.com)._
 - __[One Buck VPN](https://t.me/onebuck_vpn_bot?start=cat_gh_kalanakt)__ : _VPN right inside Telegram from $2/month: Swedish server on VLESS/Reality, works on mobile internet too. Connect in a minute with Happ or our Android and Windows apps; 1-day free trial; pay by card, crypto or Telegram Stars. [Website](https://1buckvpn.com)._
@@ -274,8 +281,10 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 ## Channels
 
 - __[Arbitrage Inception](https://t.me/ArbitrageInception)__ : _Official community channel for Arb-Inc All-in-Dex, an open-source BNB Smart Chain DEX aggregator, bridge and limit-order interface. [Website](https://arbitrage-inc.exchange)._
+- __[AviSniper Live](https://t.me/avisniper_live)__ : _Live Russian feed of filtered below-market electronics listings (iPhone, MacBook, RTX, PS5) with calculated margin after marketplace fees. [Website](https://avisniper.ru/)._
 - __[Crawlbench](https://t.me/crawlbench)__ : _Channel for Facebook Marketplace buyers and resellers with listing price checks and flipping tips. [Website](https://crawlbench.com)._
 - __[Dissonance.fi](https://t.me/dissonance_fi)__ : _Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth. [Website](https://dissonance.fi)._
+- __[TG AI Official](https://t.me/tg_app_official)__ : _Official news and updates channel for TG AI, a Telegram client with built-in AI tools and automatic connection routing across iOS, Android, Windows, and macOS. [Website](https://tgapp.ai)._
 - __[白嫖线报局](https://t.me/FreeLootDailyHub)__ : _Daily Chinese-language alerts for free games on Epic, Steam and GOG, paid apps gone free and software giveaways, with official claim links only._
 - __[远程工作线报](https://t.me/RemoteJobsDailyHub)__ : _Daily Chinese-language roundup of remote job openings with salary ranges and direct application links._
 - __[币圈线报局](https://t.me/CryptoAlphaBrief)__ : _Daily Chinese-language crypto market brief with BTC, ETH and SOL prices, the Fear and Greed Index and top headlines. Data only, not financial advice._
@@ -334,6 +343,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Telegram Story Preflight](https://github.com/TONstories/telegram-story-preflight)__ : _Check local photos and videos for Telegram Stories before upload, including dimensions, video codec and duration._
 - __[Telegram-Stremio](https://github.com/weebzone/Telegram-Stremio)__ : _Self-hosted server that streams the videos in your own Telegram channels as a multi-user Stremio and Nuvio addon, with a web panel, catalogs and per-user tokens._
 - __[tg-chat-dump](https://github.com/renkagod/tg-chat-dump)__ : _Dumps whole Telegram chats and forums into SQLite, JSONL and one folder per topic at 100,000+ messages a minute: about 110,000/min with two accounts in Telegram's takeout mode, ~4× Telegram Desktop's export measured on the same group._
+- __[TON Omniston AI Guard](https://github.com/xgbtxy/ton-omniston-ai-guard)__ : _Zero-dependency Node.js pre-signature risk guardrail, STON.fi vs. swap.coffee cross-aggregator quote verifier, TON Jetton authority auditor, and MCP server for Telegram and TON AI agents._
 
 ### Open Source Bots
 
@@ -481,6 +491,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[AIOGram](https://github.com/aiogram/aiogram)__ : _Simple, fully asynchronous framework for the Telegram Bot API, built on asyncio and aiohttp._
 - __[EzTg](https://github.com/hexyedev/eztg)__ : _A simple and asynchronous telegram api wrapper based on the official Telegram Bot API._
 - __[Pyrogram](https://github.com/pyrogram/pyrogram)__ : _Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots._
+- __[Shirdal](https://github.com/Vicious-Cycle/shirdal)__ : _Fast, transport-agnostic, context-first Python framework for Telegram Bot API and native MTProto 2.0._
 
 ### Ruby
 
