@@ -169,6 +169,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[ozvuchka_free_bot](https://t.me/ozvuchka_free_bot)__ : _Free Russian TTS bot — text to voice message, lifelike AI voices, no limits._
 - __[Starwig](https://t.me/linwan_velvet_bot)__ : _Bilingual AI companion bot with ten characters, persistent memory, voice replies, on-demand photos and short videos; playful companion chat, no explicit content; paid with Telegram Stars. [Website](https://starwig.online)._
 - __[Tarot Astral](https://t.me/Tar0_Astral_bot?start=gh_awesome)__ : _AI tarot, astrology and manifestation readings from three reader personas in English and Russian, first reading free._
+- __[TG AI Chat](https://t.me/tgai_chat_bot)__ : _AI assistant bot in Telegram for Q&A, writing, and everyday tasks, part of the TG AI messenger ecosystem. [Website](https://tgapp.ai)._
 - __[Videos Craft Bot](https://t.me/VideosCraftBot)__ : _Turns a text prompt into a YouTube video._
 - __[zosee AI Image Generator](https://t.me/zosee_image_bot?start=uawesome)__ : _Create pictures from a text prompt or edit your own photo with Nano Banana, GPT Image and Seedream. [Website](https://telegramgenerator.com)._
 
@@ -281,6 +282,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[AviSniper Live](https://t.me/avisniper_live)__ : _Live Russian feed of filtered below-market electronics listings (iPhone, MacBook, RTX, PS5) with calculated margin after marketplace fees. [Website](https://avisniper.ru/)._
 - __[Crawlbench](https://t.me/crawlbench)__ : _Channel for Facebook Marketplace buyers and resellers with listing price checks and flipping tips. [Website](https://crawlbench.com)._
 - __[Dissonance.fi](https://t.me/dissonance_fi)__ : _Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth. [Website](https://dissonance.fi)._
+- __[TG AI Official](https://t.me/tg_app_official)__ : _Official news and updates channel for TG AI, a Telegram client with built-in AI tools and automatic connection routing across iOS, Android, Windows, and macOS. [Website](https://tgapp.ai)._
 - __[白嫖线报局](https://t.me/FreeLootDailyHub)__ : _Daily Chinese-language alerts for free games on Epic, Steam and GOG, paid apps gone free and software giveaways, with official claim links only._
 - __[远程工作线报](https://t.me/RemoteJobsDailyHub)__ : _Daily Chinese-language roundup of remote job openings with salary ranges and direct application links._
 - __[币圈线报局](https://t.me/CryptoAlphaBrief)__ : _Daily Chinese-language crypto market brief with BTC, ETH and SOL prices, the Fear and Greed Index and top headlines. Data only, not financial advice._
