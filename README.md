@@ -191,6 +191,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[TV-Hub Bot](https://t.me/TvHub_Bot)__ : _Executes crypto trading signals that you forward from Telegram channels on Binance, Bybit, OKX, KuCoin, Coinbase, Bitget and Hyperliquid. Sends trade notifications and manages open positions with `/trade`. Demo accounts free. [Website](https://www.tv-hub.org/)._
 - __[Ygift](https://t.me/Ygift_bot)__ : _Telegram collectible gift valuation, rarity lookup, marketplace floor tracking, and public portfolio pricing. [Website](https://giftcheckertg.com)._
 - __[Zeus Tools](https://t.me/TheZeusBuybot)__ : _Crypto buy and sell alerts for token groups on Arc, Robinhood Chain and Solana that name each buyer (whale, smart trader, new holder or bot), with a live Top 10 trending channel. [Website](https://zeustools.app)._
+- __[IMBA Wallet](https://t.me/imbawallet_bot)__ : _Multi-chain crypto wallet (USDT, TON, BTC) in Telegram with instant virtual Visa & Mastercard cards (Apple Pay & Google Pay), global travel eSIMs, and digital gift cards._
 
 ### Channel and Community Tools
 
