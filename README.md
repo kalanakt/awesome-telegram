@@ -336,6 +336,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Telegram Story Preflight](https://github.com/TONstories/telegram-story-preflight)__ : _Check local photos and videos for Telegram Stories before upload, including dimensions, video codec and duration._
 - __[Telegram-Stremio](https://github.com/weebzone/Telegram-Stremio)__ : _Self-hosted server that streams the videos in your own Telegram channels as a multi-user Stremio and Nuvio addon, with a web panel, catalogs and per-user tokens._
 - __[tg-chat-dump](https://github.com/renkagod/tg-chat-dump)__ : _Dumps whole Telegram chats and forums into SQLite, JSONL and one folder per topic at 100,000+ messages a minute: about 110,000/min with two accounts in Telegram's takeout mode, ~4× Telegram Desktop's export measured on the same group._
+- __[TON Omniston AI Guard](https://github.com/xgbtxy/ton-omniston-ai-guard)__ : _Zero-dependency Node.js pre-signature risk guardrail, STON.fi vs. swap.coffee cross-aggregator quote verifier, TON Jetton authority auditor, and MCP server for Telegram and TON AI agents._
 
 ### Open Source Bots
 
