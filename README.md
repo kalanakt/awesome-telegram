@@ -486,6 +486,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[AIOGram](https://github.com/aiogram/aiogram)__ : _Simple, fully asynchronous framework for the Telegram Bot API, built on asyncio and aiohttp._
 - __[EzTg](https://github.com/hexyedev/eztg)__ : _A simple and asynchronous telegram api wrapper based on the official Telegram Bot API._
 - __[Pyrogram](https://github.com/pyrogram/pyrogram)__ : _Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots._
+- __[Shirdal](https://github.com/Vicious-Cycle/shirdal)__ : _Fast, transport-agnostic, context-first Python framework for Telegram Bot API and native MTProto 2.0._
 
 ### Ruby
 
