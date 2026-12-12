@@ -370,6 +370,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Amelia Group Bot](https://github.com/xAbhish3k/AmeliaRobot)__ : _Anime-themed group management bot with many features._
 - __[Marie-2.0](https://github.com/TGExplore/Marie-2.0-English)__ : _Modular group management bot, an English fork of Marie._
 - __[Saitama Robot](https://github.com/AnimeKaizoku/SaitamaRobot)__ : _An anime-themed telegram group management bot._
+- __[SieveGuard](https://github.com/incidere/sieveguard)__ : _Pure-Zig Telegram anti-spam guard (distorted PNG captcha, CAS banlist, Channel_Bot killer, GitHub URL whitelist) and extortion-free public group search._
 
 #### Userbots
 
