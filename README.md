@@ -264,6 +264,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[SEO Tools](https://t.me/seotoolsbest_bot?start=src-kalanakt)__ : _Curated directory of 180+ SEO and webmaster tools in 21 categories, with TOP picks, search and a Mini App. Free._
 - __[TempMail Hub Bot](https://t.me/tempmail_hub_bot)__ : _Temporary email inside Telegram — get a disposable inbox and receive emails and confirmation codes right in the chat. No sign-up, inbox lifetime up to 7 days. [Website](https://tempmailhub.net)._
 - __[Video to Circle](https://t.me/circle_adminhub_bot)__ : _Turns a video into a round Telegram video note you can forward to any chat; a caption like 0:30 sets where it starts. Free, no sign-up, videos up to 20 MB. [Website](https://adminhub.tools/tools/telegram-circle-video/)._
+- **[BaxiNav](https://t.me/BaxiDaoHangBot)** : *Search a Chinese Telegram directory of 9,500+ curated groups, channels and bots by category, in chat or inline. [Website](https://telegram.baxi96688.dpdns.org).*
 
 ## Web Tools
 
