@@ -251,6 +251,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 ### Utilities
 
 - __[Account Created Date](https://t.me/AccountCreatedBot)__ : _Estimate Telegram account creation dates via forwarded messages, usernames, or contacts. Supports multiple languages._
+- __[BaxiNav](https://t.me/BaxiDaoHangBot)__ : _Search a Chinese Telegram directory of 9,500+ curated groups, channels and bots by category, in chat or inline. [Website](https://telegram.baxi96688.dpdns.org)._
 - __[Lunka VPN](https://t.me/lunka_vpn_bot?start=src-cat-gh-kalanakt)__ : _Subscription VPN bot in Russian: one subscription link for up to 5 devices, VLESS with REALITY, servers in 8 countries. 3-day trial, no auto-renewal; pay via SBP or Telegram Stars. [Website](https://lunka.co)._
 - __[Media Clean](https://t.me/AIMediaclean_bot?start=awesome_kalanakt)__ : _Removes hidden AI and editing metadata (C2PA, XMP, IPTC, software tags) from photos and videos before you post them to Instagram or TikTok. Free, files up to 50 MB, 33 interface languages. [Website](https://landing-production-21d4.up.railway.app)._
 - __[Media Clean Save](https://t.me/MediaCleanSave_bot?start=awesome_kalanakt)__ : _Downloads TikTok and Instagram videos by link and returns them with hidden metadata removed (app tags, platform comments), no re-encoding, plus a short report of what was removed. Free, files up to 50 MB._
