@@ -110,6 +110,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Couscous: Guess the Word](https://t.me/play_couscous_bot?startapp=src_github_kalanakt)__ : _Ask yes-or-no questions to name the secret word a painted couscous is thinking of, with a new riddle of the day. English, Spanish, French, German and Russian._
 - __[Dehemoon](https://t.me/dehemoon_game_bot/app)__ : _Real-time 2.5D medieval strategy MMO with 5,000+ players, 70+ units, animated battle replays, and a player-driven P2P TON economy. Available in 20 languages, free with no in-game ads._
 - __[DnD5Char](https://t.me/dnd5char_bot)__ : _Create and manage D&D 5e characters in Russian, with a Mini App character sheet._
+- __[Farm Clicker](https://t.me/clicker_farm_bot?startapp=c_github)__ : _Free idle farming Mini App game with a farm city, ranks and weekly leagues, in 30 languages._
 - __[Gamee](https://t.me/gamee)__ : _Play tons of addictive games without installing any additional apps._
 - __[Games with Friends](https://t.me/BoardingGames_bot?start=src_catalog_awesome)__ : _Board and card games in a Telegram Mini App, including Durak, chess, backgammon and dominoes. Play table games with friends or bots, or choose solo puzzles such as Sudoku and 2048._
 - __[Life Sim](https://t.me/Lsimgamebot?start=src_github)__ : _A life simulation game where you live a whole life, from school and work to love and money._
