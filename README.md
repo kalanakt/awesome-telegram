@@ -543,6 +543,8 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 Listed here? Add the badge to your project:
 
+[![Awesome Telegram](https://cdn.jsdelivr.net/gh/kalanakt/awesome-telegram@24ddbd85dde88890615abc707517e1f2ab33b493/assets/Awesome%20Telegram.svg)](https://github.com/kalanakt/awesome-telegram "Awesome Telegram")
+
 ```markdown
 [![Awesome Telegram](https://cdn.jsdelivr.net/gh/kalanakt/awesome-telegram@24ddbd85dde88890615abc707517e1f2ab33b493/assets/Awesome%20Telegram.svg)](https://github.com/kalanakt/awesome-telegram "Awesome Telegram")
 ```
