@@ -286,6 +286,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[TG Market](https://tgmarket.io/)__ : _Web catalog of public Telegram channels with search by topic, language and country, subscriber and reach history, ER, ad history, exports, REST API and a remote MCP server._
 - __[Tgden](https://tgden.com/en)__ : _Search engine and catalog of public Telegram channels, group chats and bots: 1.7M+ channels, 250K+ group chats, 228K+ bots (RU/EN), with a free keyless REST API and a remote MCP server._
 - __[TG Mini Games](https://tgminigames.com/en)__ : _Catalog of Telegram mini games and bots by genre, with a short review of each._
+- __[tglist.ing](https://tglist.ing/)__ : _Directory of Telegram bots by category, with owner-verified listings, community votes and similar-bot suggestions._
 - __[TGScope Channel Audit](https://tgscope.io/tools/telegram-channel-audit)__ : _Web tool that shows what share of a Telegram channel's subscribers actually view its posts, compares it with similar channels and forecasts ad views._
 - __[TGScope Channel Creation Date](https://tgscope.io/tools/telegram-channel-creation-date)__ : _Web tool that estimates the creation period of a Telegram channel or supergroup from its username, t.me link or numeric ID._
 - __[Tiny Telegram Tools](https://tg.zovo.one)__ : _22 free Telegram bots, each with a Mini App: countdown timers, reminders, group statistics, bill splitting, habit tracking and more, each with step-by-step guides in 7 languages. [Website](https://tg.zovo.one)._
