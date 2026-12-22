@@ -371,6 +371,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 ### Tools
 
+- __[mtproto-faketls-tools](https://github.com/brigadirfound/mtproto-faketls-tools)__ : _Zero-dependency JavaScript/Node.js parser, validator, and generator for Telegram MTProto FakeTLS (0xee) proxy links (tg://proxy, t.me/proxy) and telemt.toml configs. [Web Demo](https://ladno-proxy.cloud/proverit-proxy-telegram/)._
 - __[n8n-json-feed-to-telegram](https://github.com/DeusAcc/n8n-json-feed-to-telegram)__ : _Free n8n workflow that polls a JSON endpoint and alerts on Telegram only for new entries passing a filter, no external database._
 - __[Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench)__ : _Open-source desktop app and CLI that checks whether a proxy can reach Telegram’s public web page (not the app or calls) and turns your own checked SOCKS5 and MTProto servers into a local page with setup links and QR codes._
 - __[TeleGet](https://github.com/xwc9527/telebackup)__ : _High-speed Telegram file downloader SDK for Python with multi-connection parallel downloading._
