@@ -213,6 +213,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 ### Channel and Community Tools
 
+- __[BulkPublish](https://www.bulkpublish.com)__ : _Schedules text, images and video to Telegram channels and groups through a bot you create, and sends the same post to 14 other networks. Free plan with three accounts and 30 posts a month._
 - __[CaptainPost](https://t.me/CaptainPost_bot)__ : _Automates publishing across a network of Telegram channels — route posts between the channels you own, with per-route review queues, scheduling, link rewriting and source attribution. Free tier. [Website](https://captainpost.pages.dev)._
 - __[Livegram Bot](https://t.me/LivegramBot)__ : _Livegram Bot is a builder of feedback bots for Telegram. This can be used to broadcast messages, get feedback messages in groups, get bot statistics and more._
 - __[Mitup](https://t.me/mitupbot?start=src_awesome)__ : _Organize meetups with your Telegram groups without adding a bot to them: RSVPs, waiting lists, and reminders in each person's timezone. [Open Source](https://gitlab.com/meetupbot/mitup-telegram-bot). [Website](https://mitup.social)._
