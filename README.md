@@ -444,6 +444,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[OneTag](https://github.com/fengyiqicoder/onetag)__ : _Add the bot to a Telegram group and your running Claude Code session answers people's questions there, no @ needed; also works in Discord and Slack, with a self-hostable relay._
 - __[Receipt Splitter CLI (@Drat7robot)](https://github.com/LUX1984/receipt-splitter-cli)__ : _Open-source Gemini Vision receipt parser & interactive group bill splitter bot inside Telegram._
 - __[rss bot](https://github.com/iovxw/rssbot)__ : _Lightweight Telegram RSS notification bot._
+- __[swift-claw](https://github.com/ivan-magda/swift-claw)__ : _Self-hosted personal AI assistant in one Swift binary that you talk to through a private Telegram bot._
 - __[TediCross](https://github.com/TediCross/TediCross)__ : _Bridges chats between Telegram and Discord._
 - __[Telegram Info Bot](https://github.com/ruslanty/telegram-info-bot)__ : _Find Telegram user and chat IDs, view profile details, and copy IDs with one tap. Built with Python, FastAPI, and aiogram._
 - __[Voice Summary CLI (@Good_4robot)](https://github.com/LUX1984/voice-summary-cli)__ : _Open-source voice-note cleaner, speaker diarization, and `/tldr` group chat summarizer CLI & Telegram bot._
