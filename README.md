@@ -143,6 +143,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 ### Downloaders
 
+- __[AIMusicCatalogBot](https://t.me/AIMusicCatalogBot)__ : _Free Telegram video toolkit: trim or compress video, remove sound, make video circles, GIFs and MP3._
 - __[Cyber Collector](https://t.me/cybercollectorbot)__ : _Download videos from TikTok (no watermark), Instagram Reels/Stories, YouTube Shorts, X/Twitter and Facebook. No signup required._
 - __[GetVideo](https://t.me/vidhubx_bot?start=src_gh_kalanakt)__ : _Send a link from YouTube, TikTok, Instagram, X or 1000+ other sites and get the video or audio back. Free, 12 languages, works in group chats too._
 - **[Nabbo Bot](https://t.me/nabdownloader_bot)** : *Send a video link, pick quality up to 2160p or MP3/M4A audio, subtitles and thumbnails, and get the file right in chat. Playlists supported. Free, no ads, no sign-up; files up to 50 MB. [Website](https://saha-likhon.github.io/nabbo-bot-site/).*
