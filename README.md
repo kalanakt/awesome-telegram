@@ -257,6 +257,8 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 ### Utilities
 
 - __[Account Created Date](https://t.me/AccountCreatedBot)__ : _Estimate Telegram account creation dates via forwarded messages, usernames, or contacts. Supports multiple languages._
+- __[ApiOutageBot](https://t.me/ApiOutageBot?start=c3-dir-kalanakt-b1)__ : _Monitors live latency and HTTP status across 72 search and scraping APIs with ready-to-run Python failover snippets. Free, inline support, and Mini App radar included. [Website](https://tg.apipricingindex.com/?tab=status&ref=c3-dir-kalanakt-b1)._
+- __[ApiPriceBot](https://t.me/ApiPriceBot?start=c3-dir-kalanakt-b1)__ : _Compares USD pricing and monthly TCO across 121 social, search, and scraping APIs vs 20 providers directly in Telegram. [Website](https://tg.apipricingindex.com/?tab=price&ref=c3-dir-kalanakt-b1)._
 - __[BaxiNav](https://t.me/BaxiDaoHangBot)__ : _Search a Chinese Telegram directory of 9,500+ curated groups, channels and bots by category, in chat or inline. [Website](https://telegram.baxi96688.dpdns.org)._
 - __[FreeWave VPN](https://t.me/freewavevpn_support_bot?start=src_github)__ : _VPN you set up inside Telegram: get a WireGuard, AmneziaWG, VLESS with REALITY or Shadowsocks config with a QR code for the official apps on Windows, macOS, Linux, iOS and Android. Free 3-day trial; pay with Telegram Stars or crypto. [Website](https://freewavevpn.com)._
 - __[Lunka VPN](https://t.me/lunka_vpn_bot?start=src-cat-gh-kalanakt)__ : _Subscription VPN bot in Russian: one subscription link for up to 5 devices, VLESS with REALITY, servers in 8 countries. 3-day trial, no auto-renewal; pay via SBP or Telegram Stars. [Website](https://lunka.co)._
@@ -278,6 +280,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 - __[12happy](https://www.12hpy.com/)__ : _Uptime monitoring that sends down alerts for websites, APIs and servers to a Telegram chat or group, as well as email and Slack. Telegram alerts are on the free plan, which has 50 monitors checked every 5 minutes._
 - __[AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/)__ : _Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login._
+- __[EveryInfra Telegram Mini App](https://tg.apipricingindex.com/?ref=c3-dir-kalanakt-b1)__ : _Interactive Telegram Web App comparing pay-per-call pricing across 121 data APIs, live latency radar for 72 providers, and instant JSON endpoint testing._
 - __[GramClaw](https://gramclaw.com)__ : _Telegram outreach CRM: connect your own accounts to a shared inbox, sales pipeline and throttled follow-up campaigns._
 - __[LurkAPI](https://lurkapi.com/docs/telegram/channel-posts)__ : _Paid API that returns a public channel's info, latest posts and single posts as JSON (text, views, media, reactions), without a Telegram account or bot token; an API key is required, with 100 free credits at signup._
 - __[OpenSparta](https://opensparta.com/en)__ : _SaaS workspace for managing connected Telegram accounts and proxies, with relevant conversation discovery._
@@ -303,6 +306,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[AviSniper Live](https://t.me/avisniper_live)__ : _Live Russian feed of filtered below-market electronics listings (iPhone, MacBook, RTX, PS5) with calculated margin after marketplace fees. [Website](https://avisniper.ru/)._
 - __[Crawlbench](https://t.me/crawlbench)__ : _Channel for Facebook Marketplace buyers and resellers with listing price checks and flipping tips. [Website](https://crawlbench.com)._
 - __[Dissonance.fi](https://t.me/dissonance_fi)__ : _Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth. [Website](https://dissonance.fi)._
+- __[EveryInfra](https://t.me/everyinfra)__ : _Telegram updates, live scraping/SERP API incident benchmarks, and pay-per-call pricing notes for 121 social and web data APIs. [Website](https://everyinfra.com/?ref=c3-dir-kalanakt-b1)._
 - __[TG AI Official](https://t.me/tg_app_official)__ : _Official news and updates channel for TG AI, a Telegram client with built-in AI tools and automatic connection routing across iOS, Android, Windows, and macOS. [Website](https://tgapp.ai)._
 - __[白嫖线报局](https://t.me/FreeLootDailyHub)__ : _Daily Chinese-language alerts for free games on Epic, Steam and GOG, paid apps gone free and software giveaways, with official claim links only._
 - __[远程工作线报](https://t.me/RemoteJobsDailyHub)__ : _Daily Chinese-language roundup of remote job openings with salary ranges and direct application links._
