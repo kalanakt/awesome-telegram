@@ -233,6 +233,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[NudgeRemindBot](https://t.me/NudgeRemindBot)__ : _Sets reminders using six time input formats. Free tier, one-time 150 Stars Pro upgrade, Mini App included._
 - __[SplitTabsBot](https://t.me/SplitTabsBot)__ : _Splits group bills and tracks who owes what. Free tier, one-time 150 Stars Pro upgrade, Mini App included._
 - __[TermiGram](https://t.me/TermiGram_Robot)__ : _SSH terminal and SFTP file manager inside Telegram, with a permanent free plan. [Website](https://termigram.com)._
+- __[TheNote.app](https://t.me/TheNoteAppBot)__ : _Saves forwarded Telegram posts and quick notes to TheNote.app on the web, Mac, iPhone and Android. Reply to a saved message to add to the same note. Free. [Website](https://thenote.app/tg)._
 - __[Vacato](https://t.me/vacato_bot)__ : _RDAP domain availability watchlist alerts via Telegram (also email/Slack). Free 10 domains. Not a registrar or drop-catcher. [Website](https://vacato.io)._
 
 ### Social
