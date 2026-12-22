@@ -346,6 +346,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 ### Tools
 
 - __[n8n-json-feed-to-telegram](https://github.com/DeusAcc/n8n-json-feed-to-telegram)__ : _Free n8n workflow that polls a JSON endpoint and alerts on Telegram only for new entries passing a filter, no external database._
+- __[Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench)__ : _Open-source desktop app and CLI that checks whether a proxy can reach Telegram’s public web page (not the app or calls) and turns your own checked SOCKS5 and MTProto servers into a local page with setup links and QR codes._
 - __[TeleGet](https://github.com/xwc9527/telebackup)__ : _High-speed Telegram file downloader SDK for Python with multi-connection parallel downloading._
 - __[Telegram Archive](https://github.com/GeiserX/Telegram-Archive)__ : _Automated Telegram backup with Docker. Performs incremental backups of messages and media with a web viewer, real-time listener, and push notifications._
 - __[Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui)__ : _MIT agent skill for Claude Code, Codex, Cursor, Gemini CLI and Copilot that designs bot messages, keyboards, buttons, navigation and streaming AI replies, updated with every new Bot API release._
