@@ -322,6 +322,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Crawlbench](https://t.me/crawlbench)__ : _Channel for Facebook Marketplace buyers and resellers with listing price checks and flipping tips. [Website](https://crawlbench.com)._
 - __[Dissonance.fi](https://t.me/dissonance_fi)__ : _Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth. [Website](https://dissonance.fi)._
 - __[EveryInfra](https://t.me/everyinfra)__ : _Telegram updates, live scraping/SERP API incident benchmarks, and pay-per-call pricing notes for 121 social and web data APIs. [Website](https://everyinfra.com/?ref=c3-dir-kalanakt-b1)._
+- __[LupaDeals Promo](https://t.me/lupadeals)__ : _Brazilian Portuguese channel with deals, coupons and pricing errors from stores such as Amazon, Mercado Livre and Shopee. Some links are affiliate links. [Website](https://www.lupadeals.com.br)._
 - __[TG AI Official](https://t.me/tg_app_official)__ : _Official news and updates channel for TG AI, a Telegram client with built-in AI tools and automatic connection routing across iOS, Android, Windows, and macOS. [Website](https://tgapp.ai)._
 - __[白嫖线报局](https://t.me/FreeLootDailyHub)__ : _Daily Chinese-language alerts for free games on Epic, Steam and GOG, paid apps gone free and software giveaways, with official claim links only._
 - __[远程工作线报](https://t.me/RemoteJobsDailyHub)__ : _Daily Chinese-language roundup of remote job openings with salary ranges and direct application links._
