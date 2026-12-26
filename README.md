@@ -295,6 +295,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 - __[12happy](https://www.12hpy.com/)__ : _Uptime monitoring that sends down alerts for websites, APIs and servers to a Telegram chat or group, as well as email and Slack. Telegram alerts are on the free plan, which has 50 monitors checked every 5 minutes._
 - __[AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/)__ : _Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login._
+- __[ChanTrace](https://chantrace.com/)__ : _Free web tool that reads public channels without an account, flags missing post numbers as deleted or hidden, and gives an RSS feed and CSV/JSON export._
 - __[EveryInfra Telegram Mini App](https://tg.apipricingindex.com/?ref=c3-dir-kalanakt-b1)__ : _Interactive Telegram Web App comparing pay-per-call pricing across 121 data APIs, live latency radar for 72 providers, and instant JSON endpoint testing._
 - __[GramClaw](https://gramclaw.com)__ : _Telegram outreach CRM: connect your own accounts to a shared inbox, sales pipeline and throttled follow-up campaigns._
 - __[LurkAPI](https://lurkapi.com/docs/telegram/channel-posts)__ : _Paid API that returns a public channel's info, latest posts and single posts as JSON (text, views, media, reactions), without a Telegram account or bot token; an API key is required, with 100 free credits at signup._
