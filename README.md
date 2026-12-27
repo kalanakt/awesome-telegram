@@ -118,6 +118,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Life Sim](https://t.me/Lsimgamebot?start=src_github)__ : _A life simulation game where you live a whole life, from school and work to love and money._
 - __[Living Frontier](https://t.me/ZhivoyRubezhGameBot?start=cp_080504200dcbf29a)__ : _A Telegram strategy game with an outpost campaign preview and a separate classic-defense mode. Russian interface._
 - __[MafiaNightProBot](https://t.me/MafiaNightProBot)__ : _Mafia party game for group chats, with secret roles sent by private message and day votes in the chat. Free, Pro optional._
+- __[Nova Miner](https://t.me/NovaMinerRadmanBot)__: _Earn NOVA, complete missions, play mini-games, climb the leaderboard and join gift events. NOVA are in-app points, and gift events run only when announced._
 - __[Obereg](https://t.me/obereg_game_bot?startapp=promo_awesome_tg)__ : _A dark folk-horror roguelike inside Telegram. Die mid-run and your loot burns. EN/RU._
 - __[Poker Road](https://t.me/pokerroad_bot?startapp=cp_29e49717fc817484)__ : _Solo Texas Hold'em against computer opponents in Telegram, with virtual chips and no cash prizes. English interface available._
 - __[Sapero](https://t.me/sapero_game_bot?startapp=src_github)__ : _Minesweeper Mini App with no-guess boards and 1v1 races on the same board._
