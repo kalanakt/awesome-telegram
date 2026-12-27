@@ -140,6 +140,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[OmniGest](https://t.me/OmniGest_bot)__ : _Free all-in-one group management bot with anti-spam, captcha, AI moderation, custom commands, welcome messages, and a web dashboard._
 - __[Rose](https://t.me/MissRose_bot)__ : _Powerful group management bot._
 - __[Subgate](https://t.me/MostLikelyToProBot)__ : _Members must subscribe to the group's channel before they can write. Free for one channel, Pro optional._
+- __[Sunflower Stats](https://t.me/SunStatsApp)__ : _Free Telegram group statistics bot and Mini App with full history, activity charts on custom backgrounds, 7x24 heatmaps, streaks, reply graphs, and inactive cleanup. [Website](https://sunstats.app/en)._
 
 ### Downloaders
 
