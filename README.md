@@ -239,6 +239,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[SUCH Bot Builder](https://t.me/SUCH)__ : _AI chatbot builder designed for channel admins, bot developers, business owners, and community managers to quickly and easily create free feedback and support bots._
 - __[Table of Contents Bot](https://t.me/oglavlenie_shop_bot)__ : _A bot for Telegram channel admins to create and manage a table of contents (navigation index) for their channel posts. Helps subscribers quickly find key posts, series, and themed content._
 - __[TeleCrow](https://telecrow.com)__ : _No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery._
+- __[tg-max-bot](https://github.com/brigadirfound/tg-max-bot)__ : _Open-source Node.js bot that mirrors Telegram channel posts (albums, HTML formatting, link buttons) to MAX with an automatic `erid` ad filter and 47 unit tests._
 - __[TOPTL](https://t.me/toptlbot)__ : _Discover Telegram channels, groups, and bots, and vote for your favorites. [Website](https://toptl.net)._
 - __[Your Ads Here](https://t.me/youradsherebot?start=src_github)__ : _Post a free daily ad for your channel, group, bot or business, translated into English and reviewed by a human before publication._
 - __[Zmistik](https://t.me/ZmistikBot)__ : _Monitors online sources, discovers relevant content, generates post drafts and schedules publications for Telegram channels._ [Website](https://www.zmistik.com/).
