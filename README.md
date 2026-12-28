@@ -110,6 +110,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Cavegram](https://t.me/CavegramBot)__ : _Free drawing games for group chats: Telephone, Squiggle and Monster._
 - __[Checkers](https://t.me/shashki_v_chate_bot/play?startapp=src_kalanakt)__ : _Checkers as a Mini App: play against the bot or with a friend by link, in 9 languages._
 - __[Chess Bot](https://t.me/ChessBot)__ : _Play chess with Telegram Chessbot._
+- __[ChronoRaid Arena](https://t.me/ChronoRaidArenaBot)__ : _Open-source 90-second tactical World Boss Raid RPG Mini App with inline group chat skirmishes, cooperative raid pacts and daily leaderboards._
 - __[Couscous: Guess the Word](https://t.me/play_couscous_bot?startapp=src_github_kalanakt)__ : _Ask yes-or-no questions to name the secret word a painted couscous is thinking of, with a new riddle of the day. English, Spanish, French, German and Russian._
 - __[Dehemoon](https://t.me/dehemoon_game_bot/app)__ : _Real-time 2.5D medieval strategy MMO with 5,000+ players, 70+ units, animated battle replays, and a player-driven P2P TON economy. Available in 20 languages, free with no in-game ads._
 - __[DnD5Char](https://t.me/dnd5char_bot)__ : _Create and manage D&D 5e characters in Russian, with a Mini App character sheet._
