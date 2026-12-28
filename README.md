@@ -316,6 +316,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 - __[12happy](https://www.12hpy.com/)__ : _Uptime monitoring that sends down alerts for websites, APIs and servers to a Telegram chat or group, as well as email and Slack. Telegram alerts are on the free plan, which has 50 monitors checked every 5 minutes._
 - __[AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/)__ : _Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login._
+- __[CodeRocket](https://coderocket.app/demo?template=ai-saas)__ : _Visual Telegram bot builder for testing free replies, paid credit packs and subscriptions in a browser before exporting TypeScript._
 - __[Deckflag](https://deckflag.com)__ : _Website live chat that lets a team answer visitors from a Telegram group, with a topic for each conversation._
 - __[EveryInfra Telegram Mini App](https://tg.apipricingindex.com/?ref=c3-dir-kalanakt-b1)__ : _Interactive Telegram Web App comparing pay-per-call pricing across 121 data APIs, live latency radar for 72 providers, and instant JSON endpoint testing._
 - __[GramClaw](https://gramclaw.com)__ : _Telegram outreach CRM: connect your own accounts to a shared inbox, sales pipeline and throttled follow-up campaigns._
