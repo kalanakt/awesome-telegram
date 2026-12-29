@@ -53,6 +53,7 @@ Pull requests are welcome: add your bot, tool or library, or remove something th
 - [Libraries](#libraries)
   - [C++](#c)
   - [.NET](#net)
+  - [Blood](#blood)
   - [Dart](#dart)
   - [Elixir](#elixir)
   - [Go](#go)
@@ -532,6 +533,11 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 
 - __[RxTelegram.Bot](https://github.com/RxTelegram/RxTelegram.Bot)__ : _RxTelegram uses a reactive approach to make Updates available._
 - __[Telegram.bot](https://github.com/TelegramBots/Telegram.Bot)__ : _.NET Client for Telegram Bot API._
+
+### Blood
+
+- __[bloodgram](https://github.com/BlindMaster24/bloodgram)__ : _Typed Telegram Bot API 10.5 framework for Blood with dispatcher, FSM, polling and webhooks._
+- __[bloodmt](https://github.com/BlindMaster24/bloodmt)__ : _MTProto 2.0 client framework for Blood with TL codecs, cryptography, authentication and updates._
 
 ### Dart
 
