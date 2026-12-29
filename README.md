@@ -223,6 +223,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[TrueHold](https://t.me/trueholdbot)__ : _Mini App that shows a whole crypto portfolio in one place: wallets by public address, exchanges and prediction markets. [Website](https://www.truehold.xyz)._
 - __[TV-Hub Bot](https://t.me/TvHub_Bot)__ : _Executes crypto trading signals that you forward from Telegram channels on Binance, Bybit, OKX, KuCoin, Coinbase, Bitget and Hyperliquid. Sends trade notifications and manages open positions with `/trade`. Demo accounts free. [Website](https://www.tv-hub.org/)._
 - __[Ygift](https://t.me/Ygift_bot)__ : _Telegram collectible gift valuation, rarity lookup, marketplace floor tracking, and public portfolio pricing. [Website](https://giftcheckertg.com)._
+- __[GiftRateApp](https://t.me/GiftRateApp?start=src_github)__ : _Our own bot: Telegram gift/NFT deal alerts, free price check, 24h free trial, then Pro $5/month. Disclosure: our own bot._
 - __[Zeus Tools](https://t.me/TheZeusBuybot)__ : _Crypto buy and sell alerts for token groups on Arc, Robinhood Chain and Solana that name each buyer (whale, smart trader, new holder or bot), with a live Top 10 trending channel. [Website](https://zeustools.app)._
 - __[IMBA Wallet](https://t.me/imbawallet_bot)__ : _Multi-chain crypto wallet (USDT, TON, BTC) in Telegram with instant virtual Visa & Mastercard cards (Apple Pay & Google Pay), global travel eSIMs, and digital gift cards._
 
