@@ -383,6 +383,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[FullGram](https://github.com/shermanko/FullGram)__ : _An unofficial Telegram client for iOS with Ghost Mode and Python, Lua and Rust plugin support._
 - __[Guidegram](https://github.com/guidegram/guidegram)__ : _High-capacity multi-account Telegram desktop client (100+ isolated profiles with automated anti-censorship proxy routing), featuring Ghost Mode, audit preservation, user presence & profile tracking, group analytics, and a built-in MCP server for AI agents._
 - __[Kotatogram Desktop](https://github.com/kotatogram/kotatogram-desktop)__ : _Experimental Telegram Desktop fork._
+- __[Navo Messenger](https://github.com/NavoMessenger/Navo-Client)__ : _TDLib-based client for Android, iOS, macOS and Windows with multiple accounts and per-chat translation. [Website](https://www.navo.im/)._
 - __[Nekogram](https://github.com/Nekogram/Nekogram)__ : _Open-source third-party Telegram client with few but useful mods._
 - __[NekoX](https://github.com/NekoX-Dev/NekoX)__ : _Third-party Telegram client, based on Telegram-FOSS with features added._
 - __[NexaGram](https://github.com/rumalg123/NexaGram)__ : _An unofficial Telegram Desktop fork focused on power-user workflows, persistent resumable downloads, smart message selection, and advanced chat management._
