@@ -495,6 +495,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[poly-edge (@Mageckindel_bot)](https://github.com/bgdnkor/poly-edge)__ : _Open-source Polymarket CLOB arbitrage and Hyperliquid funding-rate scanner (CLI, MCP, client-side Mini App) paired with a hosted Telegram alert bot (@Mageckindel_bot)._
 - __[kwant](https://github.com/alexsergivan/kwant)__ : _Self-hosted team of AI bots in one Rust binary, with Telegram support: bots hand work to each other with @mentions, routines run on a schedule, and risky steps wait for your approval._
 - __[Manolo Bot](https://github.com/cccaballero/manolo_bot)__ : _Self-hosted Telegram AI chat bot and Python library with an LLM agent loop, MCP tools, RAG and support for OpenAI, Gemini or local models._
+- __[MOTSELL Telegram Polling Bot](https://github.com/motsell/motsell-telegram-bot-vps)__ : _Stdlib Python 3.11+ Telegram polling bot for Linux systemd with persistent update offsets and SQLite migration tests._
 - __[OneTag](https://github.com/fengyiqicoder/onetag)__ : _Add the bot to a Telegram group and your running Claude Code session answers people's questions there, no @ needed; also works in Discord and Slack, with a self-hostable relay._
 - __[Receipt Splitter CLI (@Drat7robot)](https://github.com/LUX1984/receipt-splitter-cli)__ : _Open-source Gemini Vision receipt parser & interactive group bill splitter bot inside Telegram._
 - __[rss bot](https://github.com/iovxw/rssbot)__ : _Lightweight Telegram RSS notification bot._
