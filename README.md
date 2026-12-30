@@ -127,6 +127,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Obereg](https://t.me/obereg_game_bot?startapp=promo_awesome_tg)__ : _A dark folk-horror roguelike inside Telegram. Die mid-run and your loot burns. EN/RU._
 - __[Poker Road](https://t.me/pokerroad_bot?startapp=cp_29e49717fc817484)__ : _Solo Texas Hold'em against computer opponents in Telegram, with virtual chips and no cash prizes. English interface available._
 - __[Sapero](https://t.me/sapero_game_bot?startapp=src_github)__ : _Minesweeper Mini App with no-guess boards and 1v1 races on the same board._
+- __[So Touch Music](https://t.me/SoTouchMusicBot)__ : _Relaxing Mini App kalimba: drag across a dark screen and every note answers with light. No score and nothing to read. [Website](https://stm.aaapi.net/)._
 - __[SpyPartyProBot](https://t.me/SpyPartyProBot)__ : _Find-the-spy party game for group chats, 3 to 12 players, with secret places sent by private message. Free, Pro optional._
 - __[Tap Tim](https://t.me/NeuroTimBot/app?startapp=src_gh_kalanakt)__ : _A clicker Mini App where you grow the cyber-character Tim from an egg through 10 forms, with clans and a card album. Russian interface. Free, optional Stars purchases._
 - __[Together](https://t.me/GameTogetherBot?start=src_kalanakt)__ : _A question game for deeper conversations, played as a Mini App: everyone answers the same question in private, then all answers are revealed at once. Free._
