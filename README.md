@@ -324,6 +324,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Video to Circle](https://t.me/circle_adminhub_bot)__ : _Turns a video into a round Telegram video note you can forward to any chat; a caption like 0:30 sets where it starts. Free, no sign-up, videos up to 20 MB. [Website](https://adminhub.tools/tools/telegram-circle-video/)._
 - __[Video to MP3](https://t.me/VideoToMp3SoundBot?start=awesome_kalanakt)__ : _Turns a video, voice message or song into an MP3 at up to 320 kbit/s; a Mini App trims it, changes the speed, removes noise and makes ringtones. Your own files up to 2 GB and 5 minutes, 33 languages, free with a channel subscription._
 - __[XiaSouSou](https://t.me/xiasousouBot)__ : _Search public Telegram groups, channels, videos, music, movies and news in Chinese, with filters and inline search. Free._
+- __[Zorge](https://t.me/ZorgeDeal_Bot?start=cat_kalanakt)__ : _Sends you the original when someone deletes or edits a message in the private chats you choose, from the moment you connect it. No Telegram Premium needed; works by paid subscription._
 
 ## Web Tools
 
