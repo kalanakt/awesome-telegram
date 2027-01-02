@@ -286,6 +286,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[T-Social](https://t.me/TSocialAppBot)__ : _TikTok-style social Mini App for Telegram: short clips, trending creators, AI chat characters. 18+._
 - __[VirtFlowers](https://t.me/virtflowers_bot?start=c_gh_kalanakt)__ : _Send virtual 3D flower bouquets with a message to any chat. The bouquet can be placed on a real table in AR through the phone camera. Mini App included. [Website](https://virtflowers.com)._
 - __[WhisperLockBot](https://t.me/WhisperLockBot)__ : _Sends a locked message only the intended recipient can open, inline. Free tier, one-time 150 Stars Pro upgrade, Mini App included._
+- __[Your Star](https://t.me/gab44_astro_bot?startapp)__ : _Enter a birth date, see the star whose light set out that day and the date it reaches you, then send it as a birthday wish. Free, in English, French and Arabic._
 
 ### Learning and Reference
 
