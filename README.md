@@ -119,6 +119,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Farm Clicker](https://t.me/clicker_farm_bot?startapp=c_github)__ : _Free idle farming Mini App game with a farm city, ranks and weekly leagues, in 30 languages._
 - __[Gamee](https://t.me/gamee)__ : _Play tons of addictive games without installing any additional apps._
 - __[Games with Friends](https://t.me/BoardingGames_bot?start=src_catalog_awesome)__ : _Board and card games in a Telegram Mini App, including Durak, chess, backgammon and dominoes. Play table games with friends or bots, or choose solo puzzles such as Sudoku and 2048._
+- __[Lexi](https://t.me/LexiDailyWordBot)__ : _A new five-letter English word every day with six guesses, alone in the Mini App or on one shared board for the whole group._
 - __[Life Sim](https://t.me/Lsimgamebot?start=src_github)__ : _A life simulation game where you live a whole life, from school and work to love and money._
 - __[Living Frontier](https://t.me/ZhivoyRubezhGameBot?start=cp_080504200dcbf29a)__ : _A Telegram strategy game with an outpost campaign preview and a separate classic-defense mode. Russian interface._
 - __[MafiaNightProBot](https://t.me/MafiaNightProBot)__ : _Mafia party game for group chats, with secret roles sent by private message and day votes in the chat. Free, Pro optional._
