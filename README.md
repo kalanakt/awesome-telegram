@@ -310,6 +310,7 @@ Telegram is a free, cloud-based messaging app with optional end-to-end encrypted
 - __[Metadata searcher](https://t.me/Metadatarobot)__ : _Inspect and remove supported file metadata in Telegram; images, audio and documents up to 20 MB (Russian interface)._
 - __[@miao6bot](https://t.me/miao6bot)__ : _Miaosou (秒搜), a Chinese-language search bot for public Telegram channels, groups, videos, images and text posts, with filters by content type. [Website](https://miao6bot.cc/)._
 - __[@MiSmsFlashBot](https://t.me/MiSmsFlashBot)__ : _Paid temporary virtual numbers to receive SMS inside Telegram without using your personal number. Compare services, countries, operators and prices before confirming._
+- __[NoIDeSim](https://t.me/NolDeSim_bot)__ : _Buy travel eSIM data plans for 190+ countries with no ID or account, pay with Telegram Stars or crypto and get the QR code in the chat._
 - __[Nordic VPN](https://t.me/NordicDevs_bot)__ : _Telegram bot for starting a trial and managing a VPN subscription that works with compatible apps such as Happ and INCY._ [Website](https://nordic-devs.com/en/).
 - __[NoSaveChat](https://t.me/NoSaveChatBot?start=awesome_kalanakt)__ : _Opens a WhatsApp or Telegram chat by phone number without saving the contact; also QR code, prefilled text and inline mode. 33 languages, free with a channel subscription._
 - __[NXTL eSIM](https://t.me/NXTLeSIMBot)__ : _Buy NXTL travel data eSIMs for 180+ countries, top up, check usage and manage your eSIMs in Telegram._
